@@ -308,10 +308,17 @@
       font-size: 0.9rem;
       flex-wrap: wrap;
     }
-    .contact-quick span {
+    .contact-quick span,
+    .contact-quick a {
       display: flex;
       align-items: center;
       gap: 0.4rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .contact-quick a:hover {
+      color: var(--primary);
     }
 
     /* Hero Profile Card */
@@ -1005,6 +1012,32 @@
       font-size: 0.9rem;
       background: var(--bg);
     }
+    .footer-socials {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 0.85rem 0 1rem;
+    }
+    .footer-socials a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: border-color 0.2s, color 0.2s, transform 0.2s;
+    }
+    .footer-socials a:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
 
     /* Responsive */
     @media (max-width: 992px) {
@@ -1126,10 +1159,18 @@
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                 Udupi, Karnataka, India
               </span>
-              <span>
+              <a href="mailto:chirags.mca.2025@pim.ac.in">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
                 chirags.mca.2025@pim.ac.in
-              </span>
+              </a>
+              <a href="https://www.linkedin.com/in/chirag-s-779159328" target="_blank" rel="noopener noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/chiragsmca2025-oss" target="_blank" rel="noopener noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                GitHub
+              </a>
             </div>
           </div>
 
@@ -1175,6 +1216,16 @@
                 <button class="btn btn-outline btn-sm" style="flex:1" onclick="copyContact('7892360746', 'Phone number copied!')">
                   Copy Phone
                 </button>
+              </div>
+              <div style="margin-top: 0.6rem; display: flex; gap: 0.6rem;">
+                <a href="https://www.linkedin.com/in/chirag-s-779159328" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="flex:1; justify-content:center;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                  LinkedIn
+                </a>
+                <a href="https://github.com/chiragsmca2025-oss" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="flex:1; justify-content:center;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
               </div>
             </div>
           </div>
@@ -1548,6 +1599,14 @@
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
                 <span>Resume PDF</span>
               </button>
+              <a href="https://www.linkedin.com/in/chirag-s-779159328" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/chiragsmca2025-oss" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>GitHub</span>
+              </a>
             </div>
           </div>
         </div>
@@ -1642,6 +1701,30 @@
               </div>
             </div>
 
+            <a href="https://www.linkedin.com/in/chirag-s-779159328" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+              <div class="contact-method">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div class="contact-details">
+                  <h5>LinkedIn</h5>
+                  <p>linkedin.com/in/chirag-s-779159328</p>
+                </div>
+              </div>
+            </a>
+
+            <a href="https://github.com/chiragsmca2025-oss" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+              <div class="contact-method">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div class="contact-details">
+                  <h5>GitHub</h5>
+                  <p>github.com/chiragsmca2025-oss</p>
+                </div>
+              </div>
+            </a>
+
             <div style="margin-top: 1.5rem; padding: 1.25rem; background: var(--bg-card-subtle); border-radius: 12px; border: 1px solid var(--border);">
               <p style="font-size: 0.88rem; color: var(--text-muted); margin:0;">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" style="display:inline-block; vertical-align:text-bottom; margin-right:4px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
@@ -1686,7 +1769,17 @@
   <footer>
     <div class="container">
       <p style="font-weight: 600; color: var(--text-main); margin-bottom: 0.4rem;">Chirag S &bull; MCA Graduate &bull; Software Developer</p>
-      <p style="margin-bottom: 0.75rem;">Poornaprajna Institute of Management, Udupi &bull; Built with HTML5, Modern CSS & Vanilla JS</p>
+      <p style="margin-bottom: 0.5rem;">Poornaprajna Institute of Management, Udupi &bull; Built with HTML5, Modern CSS & Vanilla JS</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/chirag-s-779159328" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/chiragsmca2025-oss" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          GitHub
+        </a>
+      </div>
       <p style="font-size: 0.8rem; color: var(--text-muted);">&copy; 2026 Chirag S. All rights reserved.</p>
     </div>
   </footer>
@@ -1708,6 +1801,8 @@
           <div style="text-align: right;">
             <p style="color: var(--text-muted); font-size: 0.9rem;"><strong>Email:</strong> chirags.mca.2025@pim.ac.in</p>
             <p style="color: var(--text-muted); font-size: 0.9rem;"><strong>Phone:</strong> +91 7892360746</p>
+            <p style="color: var(--text-muted); font-size: 0.9rem;"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/chirag-s-779159328" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">linkedin.com/in/chirag-s-779159328</a></p>
+            <p style="color: var(--text-muted); font-size: 0.9rem;"><strong>GitHub:</strong> <a href="https://github.com/chiragsmca2025-oss" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">github.com/chiragsmca2025-oss</a></p>
           </div>
         </div>
 
